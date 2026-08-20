@@ -32,6 +32,6 @@ void AATestCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComp
 
 float AATestCharacter::test()
 {
-	return 1;
+	return 2;
 }
 
