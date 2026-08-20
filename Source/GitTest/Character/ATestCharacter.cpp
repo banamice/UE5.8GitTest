@@ -30,3 +30,8 @@ void AATestCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComp
 	Super::SetupPlayerInputComponent(PlayerInputComponent);
 }
 
+float AATestCharacter::test()
+{
+	return 1;
+}
+
